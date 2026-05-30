@@ -1,0 +1,6 @@
+{
+  "name": "TreeMaster: R-Powered Decision Tree Dashboard",
+  "description": "An interactive web application for automated training, pruning, and evaluation of Classification and Segmentation Trees using R (WebR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
